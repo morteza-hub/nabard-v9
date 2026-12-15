@@ -1,0 +1,15 @@
+{
+  "name": "nabard-adad",
+  "version": "1.0.0",
+  "description": "بازی آموزشی نبرد اعداد مثبت و منفی",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static web app ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/app": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "appId": "ir.benitajafari.nabardadad",
+  "appName": "نبرد اعداد مثبت و منفی",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
